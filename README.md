@@ -13,6 +13,11 @@
 
 I'm an AI Engineer with experience in **building AI-powered SaaS products** and research interests in Agentic AI, Computer Vision, Multimodal AI, and Information Retrieval. Earned **7 academic honours** at the University of Asia Pacific and won the **Best Group Award at Nippon AI Dojo 2026**, a programme funded by Japan’s Ministry of Economy, Trade and Industry (METI).
 
+## Current Focus
+- Learning Deep Learning to build a strong foundation.
+- Studying AI Engineering fundamentals to learn how to build AI-native software.
+- Conducting research on RAG.
+
 ## Technical Skills
 
 <div align="center">
