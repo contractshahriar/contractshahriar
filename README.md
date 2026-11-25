@@ -3,10 +3,10 @@
 </picture>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/arefin40/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="24"></a>
-  <a href="https://www.facebook.com/Arefin40/"><img src="assets/badges/facebook.svg" alt="Facebook" height="24"></a>
-  <a href="mailto:arfin17310@gmail.com"><img src="assets/badges/email.svg" alt="Email" height="24"></a>
-  <a href="https://shahriar-arefin.vercel.app"><img src="assets/badges/portfolio-website.svg" alt="Portfolio Website" height="24"></a>
+  <a href="https://www.linkedin.com/in/contractshahriar/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="24"></a>
+  <a href="https://www.facebook.com/contractshahriar/"><img src="assets/badges/facebook.svg" alt="Facebook" height="24"></a>
+  <a href="mailto:contractshahriar@gmail.com"><img src="assets/badges/email.svg" alt="Email" height="24"></a>
+  <a href="https://contractshahriar.vercel.app"><img src="assets/badges/portfolio-website.svg" alt="Portfolio Website" height="24"></a>
 </div>
 
 ## About
@@ -240,31 +240,31 @@ I'm an AI Engineer with experience in **building AI-powered SaaS products** and 
    <picture>
       <source
          media="(prefers-color-scheme: light)"
-         srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Arefin40&layout=compact&langs_count=4&hide_values=true&theme=light_github&title_color=0FA4E9&border_color=E4E2E2"
+         srcset="https://github-stats-extended.vercel.app/api/top-langs?username=contractshahriar&layout=compact&langs_count=4&hide_values=true&theme=light_github&title_color=0FA4E9&border_color=E4E2E2"
       />
       <source
          media="(prefers-color-scheme: dark)"
-         srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Arefin40&layout=compact&langs_count=4&hide_values=true&theme=dark_github&title_color=0FA4E9&border_color=30363D"
+         srcset="https://github-stats-extended.vercel.app/api/top-langs?username=contractshahriar&layout=compact&langs_count=4&hide_values=true&theme=dark_github&title_color=0FA4E9&border_color=30363D"
       />
       <img
          height="170"
          alt="Top Languages"
-         src="https://github-stats-extended.vercel.app/api/top-langs?username=Arefin40&layout=compact&langs_count=4&hide_values=true&theme=dark_github&title_color=0FA4E9&border_color=30363D"
+         src="https://github-stats-extended.vercel.app/api/top-langs?username=contractshahriar&layout=compact&langs_count=4&hide_values=true&theme=dark_github&title_color=0FA4E9&border_color=30363D"
       />
    </picture>
    <picture>
       <source
          media="(prefers-color-scheme: light)"
-         srcset="https://github-readme-streak-stats.herokuapp.com?user=Arefin40&short_numbers=true&fire=0FA4E9&currStreakLabel=0FA4E9&sideNums=0FA4E9&ring=008AAA&currStreakNum=0FA4E9&sideLabels=008AAA&background=FFFFFF&stroke=E4E2E2&text=000000&border=E4E2E2"
+         srcset="https://github-readme-streak-stats.herokuapp.com?user=contractshahriar&short_numbers=true&fire=0FA4E9&currStreakLabel=0FA4E9&sideNums=0FA4E9&ring=008AAA&currStreakNum=0FA4E9&sideLabels=008AAA&background=FFFFFF&stroke=E4E2E2&text=000000&border=E4E2E2"
       />
       <source
          media="(prefers-color-scheme: dark)"
-         srcset="https://github-readme-streak-stats.herokuapp.com?user=Arefin40&short_numbers=true&fire=0FA4E9&currStreakLabel=0FA4E9&sideNums=0FA4E9&ring=008AAA&currStreakNum=0FA4E9&sideLabels=008AAA&theme=dark&background=0D1116&stroke=30363D&border=30363D"
+         srcset="https://github-readme-streak-stats.herokuapp.com?user=contractshahriar&short_numbers=true&fire=0FA4E9&currStreakLabel=0FA4E9&sideNums=0FA4E9&ring=008AAA&currStreakNum=0FA4E9&sideLabels=008AAA&theme=dark&background=0D1116&stroke=30363D&border=30363D"
       />
       <img
          height="170"
          alt="GitHub Streak"
-         src="https://github-readme-streak-stats.herokuapp.com?user=Arefin40&fire=0FA4E9&currStreakLabel=0FA4E9&sideNums=0FA4E9&ring=008AAA&currStreakNum=0FA4E9&sideLabels=008AAA&background=FFFFFF&stroke=E4E2E2&text=000000&border=E4E2E2"
+         src="https://github-readme-streak-stats.herokuapp.com?user=contractshahriar&fire=0FA4E9&currStreakLabel=0FA4E9&sideNums=0FA4E9&ring=008AAA&currStreakNum=0FA4E9&sideLabels=008AAA&background=FFFFFF&stroke=E4E2E2&text=000000&border=E4E2E2"
       />
    </picture>
 </div>
